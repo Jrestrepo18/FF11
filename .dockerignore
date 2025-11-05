@@ -1,0 +1,21 @@
+# Ignorar directorios de artefactos de compilación
+**/bin/
+**/obj/
+
+# Ignorar configuraciones de IDE y de usuario
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Ignorar archivos del propio Docker
+Dockerfile
+.dockerignore
+
+# Ignorar archivos de control de versiones
+.git
+.gitignore
+
+# Ignorar archivos de configuración de desarrollo que no deben ir en la imagen
+**/appsettings.Development.json
+**/secrets.json
